@@ -699,11 +699,10 @@ footer {
       <span class="item-type-badge">Guia</span>
       <span class="item-title">Product Discovery</span>
     </button>
-    <div class="item">
+    <button class="item" style="--item-color:#7C3AED" onclick="openDetail('usm')">
       <span class="item-type-badge">Guia</span>
       <span class="item-title">User Story Mapping</span>
-      <span class="item-source">OneDrive</span>
-    </div>
+    </button>
     <a class="item" style="--item-color:#7C3AED" href="https://www.figma.com/board/b5dy4RN5uZSr1QRT9gBkhE/Template-Quick-Discovery?node-id=12-4113" target="_blank">
       <span class="item-type-badge">Template</span>
       <span class="item-title">Quick Discovery</span>
@@ -719,11 +718,10 @@ footer {
       <span class="item-title">Case Quick Discovery</span>
       <svg class="item-ext-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M11 7.5V11.5C11 11.7761 10.7761 12 10.5 12H2.5C2.22386 12 2 11.7761 2 11.5V3.5C2 3.22386 2.22386 3 2.5 3H6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M9 2H12V5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2L7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
     </a>
-    <div class="item">
+    <button class="item" style="--item-color:#7C3AED" onclick="openDetail('talk-discovery')">
       <span class="item-type-badge">Talk</span>
       <span class="item-title">Bora falar de Discovery</span>
-      <span class="item-source">OneDrive</span>
-    </div>
+    </button>
   </div>
   <div class="next-step" style="--step-color:#D97706">
     Próximo passo: <a href="#priorizacao">Priorização →</a>
@@ -791,19 +789,19 @@ footer {
   <div class="item-group">
     <div class="item-group-label">Como funcionam as cerimônias</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Cerimônias e organização Upstream · Parte I</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Cerimônias e organização Upstream · Parte II</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Delivery Cerimônias (downstream) · Parte I</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Delivery Cerimônias (downstream) · Parte II</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-upstream-1')"><span class="item-type-badge">Talk</span><span class="item-title">Cerimônias e organização Upstream · Parte I</span></button>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-upstream-2')"><span class="item-type-badge">Talk</span><span class="item-title">Cerimônias e organização Upstream · Parte II</span></button>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-delivery-1')"><span class="item-type-badge">Talk</span><span class="item-title">Delivery Cerimônias (downstream) · Parte I</span></button>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-delivery-2')"><span class="item-type-badge">Talk</span><span class="item-title">Delivery Cerimônias (downstream) · Parte II</span></button>
     </div>
   </div>
 
   <div class="item-group">
     <div class="item-group-label">Exemplos reais de times Orla</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Exemplo de Refinamento · ANBIMA Data</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Exemplo de Review · ANBIMA Data</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">ANBIMA · Bastidores de uma entrega</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-refinamento')"><span class="item-type-badge">Talk</span><span class="item-title">Exemplo de Refinamento · ANBIMA Data</span></button>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-review')"><span class="item-type-badge">Talk</span><span class="item-title">Exemplo de Review · ANBIMA Data</span></button>
+      <button class="item" style="--item-color:#059669" onclick="openDetail('talk-bastidores')"><span class="item-type-badge">Talk</span><span class="item-title">ANBIMA · Bastidores de uma entrega</span></button>
     </div>
   </div>
 
@@ -831,7 +829,7 @@ footer {
   <div class="item-group">
     <div class="item-group-label">Guias e Frameworks</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Guia</span><span class="item-title">Montar Teste A/B</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#DC2626" onclick="openDetail('teste-ab')"><span class="item-type-badge">Guia</span><span class="item-title">Montar Teste A/B</span></button>
       <button class="item" style="--item-color:#DC2626" onclick="openDetail('northstar')">
         <span class="item-type-badge">Framework</span>
         <span class="item-title">North Star Metric</span>
@@ -874,16 +872,16 @@ footer {
   <div class="item-group">
     <div class="item-group-label">Talks</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Design Talk · Ferramentas de IA no Design</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#0891B2" onclick="openDetail('talk-design')"><span class="item-type-badge">Talk</span><span class="item-title">Design Talk · Ferramentas de IA no Design</span></button>
     </div>
   </div>
 
   <div class="item-group">
     <div class="item-group-label">Livros de referência</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Livro EN</span><span class="item-title">Web UI Design for the Human Eye · Colors, Space, Contrast</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Livro EN</span><span class="item-title">Web UI Design Process · The Visual Power of Mockups</span><span class="item-source">OneDrive</span></div>
-      <div class="item"><span class="item-type-badge">Livro EN</span><span class="item-title">Web UI Trends · Dramatic Typography</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#0891B2" onclick="openDetail('livro-human-eye')"><span class="item-type-badge">Livro EN</span><span class="item-title">Web UI Design for the Human Eye · Colors, Space, Contrast</span></button>
+      <button class="item" style="--item-color:#0891B2" onclick="openDetail('livro-process')"><span class="item-type-badge">Livro EN</span><span class="item-title">Web UI Design Process · The Visual Power of Mockups</span></button>
+      <button class="item" style="--item-color:#0891B2" onclick="openDetail('livro-trends')"><span class="item-type-badge">Livro EN</span><span class="item-title">Web UI Trends · Dramatic Typography</span></button>
     </div>
   </div>
 </section>
@@ -913,14 +911,14 @@ footer {
         <span class="item-title">Guardião do Assunto</span>
         <svg class="item-ext-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M11 7.5V11.5C11 11.7761 10.7761 12 10.5 12H2.5C2.22386 12 2 11.7761 2 11.5V3.5C2 3.22386 2.22386 3 2.5 3H6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M9 2H12V5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2L7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
       </a>
-      <div class="item"><span class="item-type-badge">Talk</span><span class="item-title">Team Building</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#374151" onclick="openDetail('talk-team')"><span class="item-type-badge">Talk</span><span class="item-title">Team Building</span></button>
     </div>
   </div>
 
   <div class="item-group">
     <div class="item-group-label">Produtividade com IA</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Curso</span><span class="item-title">IA para Produtividade · Construindo seu primeiro Agente de IA</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#374151" onclick="openDetail('curso-ia')"><span class="item-type-badge">Curso</span><span class="item-title">IA para Produtividade · Construindo seu primeiro Agente de IA</span></button>
     </div>
   </div>
 
@@ -955,7 +953,7 @@ footer {
   <div class="item-group">
     <div class="item-group-label">Cursos</div>
     <div class="items">
-      <div class="item"><span class="item-type-badge">Curso</span><span class="item-title">Storytelling para Negócios · Raphael Farinazzo</span><span class="item-source">OneDrive</span></div>
+      <button class="item" style="--item-color:#92400E" onclick="openDetail('curso-storytelling')"><span class="item-type-badge">Curso</span><span class="item-title">Storytelling para Negócios · Raphael Farinazzo</span></button>
     </div>
   </div>
 
@@ -1238,10 +1236,58 @@ const MATERIALS = {
     color: '#7C3AED',
     bg: '#F5F0FF',
     content: `
-      <div class="coming-soon">
-        <div class="coming-soon-icon">🔧</div>
-        <div class="coming-soon-title">Conteúdo em breve</div>
-        <p class="coming-soon-desc">A Matriz CSD (Certezas, Suposições e Dúvidas) é um framework de alinhamento de time no início de um Discovery. Ele ajuda o grupo a separar o que sabe, o que assume e o que ainda precisa investigar. O guia completo está sendo preparado e estará disponível em breve.</p>
+      <p class="detail-intro">A Matriz CSD (Certezas, Suposições e Dúvidas) é um exercício colaborativo usado no início de um Discovery para alinhar o que o time sabe, o que assume e o que ainda precisa investigar. Ela transforma achismos em perguntas de pesquisa.</p>
+      <div class="concept-row">
+        <div class="concept-card" style="border-left-color:#7C3AED">
+          <div class="concept-card-letter" style="color:#7C3AED">C</div>
+          <div class="concept-card-term">Certezas</div>
+          <div class="concept-card-desc">O que o time sabe com confiança — dados reais, feedbacks confirmados, comportamentos observados. Evite colocar aqui o que é apenas crença.</div>
+        </div>
+        <div class="concept-card" style="border-left-color:#7C3AED">
+          <div class="concept-card-letter" style="color:#7C3AED">S</div>
+          <div class="concept-card-term">Suposições</div>
+          <div class="concept-card-desc">O que o time acredita ser verdade, mas ainda não validou. São as hipóteses que guiam as decisões — e que precisam ser testadas.</div>
+        </div>
+        <div class="concept-card" style="border-left-color:#7C3AED">
+          <div class="concept-card-letter" style="color:#7C3AED">D</div>
+          <div class="concept-card-term">Dúvidas</div>
+          <div class="concept-card-desc">O que o time genuinamente não sabe. São perguntas abertas que a pesquisa precisa responder antes de qualquer decisão de solução.</div>
+        </div>
+      </div>
+      <h2 class="detail-section-title">Como conduzir a sessão</h2>
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">1</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Reúna o time (PM, PD, Eng, stakeholders)</div>
+            <div class="step-item-desc">Quanto mais perspectivas, mais rico o mapa. 30 a 60 minutos são suficientes.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">2</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Silêncio individual primeiro</div>
+            <div class="step-item-desc">Cada pessoa escreve post-its nas três colunas sem influência do grupo. Evita que vozes mais fortes dominem.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">3</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Compartilhe e agrupe</div>
+            <div class="step-item-desc">Cada pessoa cola seus itens e o grupo agrupa os similares. Discordâncias entre colunas (o que um acha certeza, outro acha suposição) revelam os pontos mais críticos.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">4</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Priorize as dúvidas</div>
+            <div class="step-item-desc">Das dúvidas listadas, quais respondem primeiro? Elas viram as perguntas de pesquisa do Discovery.</div>
+          </div>
+        </div>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">💡</span>
+        <span>Suposições que o time não consegue mover para Certezas são as mais perigosas — são as que costumam virar funcionalidades erradas. Mapeá-las é o primeiro passo para invalidá-las antes de construir.</span>
       </div>
     `
   },
@@ -1652,6 +1698,525 @@ const MATERIALS = {
       <div class="callout tip">
         <span class="callout-icon">💡</span>
         <span>Comece pelo 04_voz se seu objetivo é escrever. É o que mais muda o resultado.</span>
+      </div>
+    `
+  },
+
+  'usm': {
+    title: 'User Story Mapping',
+    badge: 'Guia',
+    category: 'Discovery',
+    color: '#7C3AED',
+    bg: '#F5F0FF',
+    content: `
+      <p class="detail-intro">User Story Mapping é uma técnica de visualização criada por Jeff Patton que organiza as histórias de usuário em um mapa bidimensional: atividades na horizontal e detalhes na vertical. O resultado é uma visão compartilhada do produto inteiro.</p>
+      <h2 class="detail-section-title">Por que usar</h2>
+      <ul class="checklist">
+        <li>Ajuda o time a enxergar o produto como um todo, não como uma lista de tickets</li>
+        <li>Facilita a identificação do MVP por "fatiar" horizontalmente o mapa</li>
+        <li>Alinha entendimento entre design, produto e engenharia antes de construir</li>
+        <li>Revela lacunas e sobreposições no backlog</li>
+      </ul>
+      <h2 class="detail-section-title">Pré-requisitos</h2>
+      <div class="callout info">
+        <span class="callout-icon">👥</span>
+        <span>Participantes multidisciplinares: design, engenharia, produto e stakeholders com conhecimento do domínio. Sem essa diversidade, o mapa fica incompleto.</span>
+      </div>
+      <h2 class="detail-section-title">Processo passo a passo</h2>
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">1</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Identifique as atividades principais (eixo horizontal)</div>
+            <div class="step-item-desc">São os grandes blocos do fluxo do usuário — "Buscar imóvel", "Simular financiamento", "Assinar contrato". Limite-se a 5–8 atividades.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">2</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Quebre cada atividade em tarefas</div>
+            <div class="step-item-desc">Dentro de cada atividade, liste as ações que o usuário faz para completá-la. Ex: em "Buscar imóvel" → filtrar por bairro, ver fotos, salvar favorito.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">3</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Defina histórias por tarefa (eixo vertical)</div>
+            <div class="step-item-desc">Abaixo de cada tarefa, escreva as histórias de usuário que a compõem. Histórias mais importantes ficam no topo.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#7C3AED">4</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Priorize por MVP (fatias horizontais)</div>
+            <div class="step-item-desc">Trace uma linha horizontal que corta o mapa incluindo apenas o mínimo necessário para entregar valor. Tudo acima da linha = release 1.</div>
+          </div>
+        </div>
+      </div>
+      <h2 class="detail-section-title">Dicas da metodologia</h2>
+      <ul class="checklist">
+        <li>Defina um tempo limite por etapa (ex: 15 min por atividade)</li>
+        <li>Use cores diferentes para temas ou épicos</li>
+        <li>Para sessões presenciais, use post-its físicos — a fisicalidade ajuda no engajamento</li>
+        <li>Não confunda o mapa com o backlog — o mapa é narrativa, o backlog é execução</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">📚</span>
+        <span>Referência: Jeff Patton — <em>User Story Mapping: Discover the Whole Story, Build the Right Product</em>.</span>
+      </div>
+    `
+  },
+
+  'talk-discovery': {
+    title: 'Bora falar de Discovery',
+    badge: 'Talk',
+    category: 'Discovery',
+    color: '#7C3AED',
+    bg: '#F5F0FF',
+    content: `
+      <p class="detail-intro">Uma conversa franca sobre o que é (e o que não é) Discovery no dia a dia de um time de produto. A talk explora como o processo de entender problemas antes de construir soluções transforma a qualidade das entregas.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>O que significa fazer Discovery de verdade vs. Discovery de fachada</li>
+        <li>Quando entrar em modo Discovery e quando sair dele</li>
+        <li>Técnicas práticas para pesquisa rápida em contextos ágeis</li>
+        <li>Como apresentar hipóteses e resultados para o time e stakeholders</li>
+        <li>Armadilhas comuns e como evitá-las</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'talk-upstream-1': {
+    title: 'Cerimônias e organização Upstream · Parte I',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Primeira parte da série sobre cerimônias upstream — as reuniões e rituais que organizam o trabalho antes de entrar no sprint. Foca em como estruturar o fluxo de refinamento e planejamento de Discovery.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>O que é o fluxo upstream e por que ele existe</li>
+        <li>Diferença entre backlog de discovery e backlog de delivery</li>
+        <li>Como conduzir sessões de refinamento de épicos</li>
+        <li>Cadência ideal de cerimônias upstream para times de produto</li>
+        <li>Papéis e responsabilidades: quem deve participar de cada cerimônia</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time. Continue com a Parte II para aprofundar o tema.</span>
+      </div>
+    `
+  },
+
+  'talk-upstream-2': {
+    title: 'Cerimônias e organização Upstream · Parte II',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Continuação da série upstream, com foco em aplicação prática e exemplos reais de como times da Orla organizam o fluxo de trabalho antes do sprint.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>Exemplos reais de como o fluxo upstream funciona na Orla</li>
+        <li>Como lidar com incerteza e dependências externas no planejamento</li>
+        <li>Técnicas para manter o backlog upstream saudável</li>
+        <li>Como o upstream se conecta com o downstream (sprint)</li>
+        <li>Armadilhas e aprendizados de times que já passaram por isso</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'talk-delivery-1': {
+    title: 'Delivery Cerimônias (downstream) · Parte I',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Primeira parte da série sobre cerimônias de delivery — os rituais que estruturam o sprint e garantem que o time entregue com qualidade e previsibilidade.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>O que são cerimônias downstream e para que servem</li>
+        <li>Planning: como planejar sprints com clareza e comprometimento</li>
+        <li>Daily: como tornar a daily útil sem virar status report</li>
+        <li>Refinamento downstream: preparando histórias para o sprint</li>
+        <li>Métricas de acompanhamento durante o sprint</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time. Continue com a Parte II para ver Review e Retrospectiva.</span>
+      </div>
+    `
+  },
+
+  'talk-delivery-2': {
+    title: 'Delivery Cerimônias (downstream) · Parte II',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Continuação da série downstream, com foco em Review e Retrospectiva — as duas cerimônias que fecham o ciclo e garantem melhoria contínua do time.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>Como conduzir uma Review que gera feedback real dos stakeholders</li>
+        <li>Como preparar a demo para que seja útil, não decorativa</li>
+        <li>Retrospectiva: formatos práticos além do clássico "bem/melhorar/ação"</li>
+        <li>Como transformar aprendizados de retro em mudanças reais</li>
+        <li>O ciclo completo: como upstream e downstream se conectam</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'talk-refinamento': {
+    title: 'Exemplo de Refinamento · ANBIMA Data',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Gravação de uma sessão real de refinamento do time ANBIMA Data. Uma oportunidade rara de assistir como a teoria se traduz na prática — com toda a confusão, perguntas e decisões que uma sessão real envolve.</p>
+      <h2 class="detail-section-title">O que você vai aprender</h2>
+      <ul class="checklist">
+        <li>Como o time conduz o refinamento de histórias complexas</li>
+        <li>Como lidar com histórias mal definidas e chegar em critérios de aceite claros</li>
+        <li>Como PM e PD colaboram durante o refinamento</li>
+        <li>Perguntas que revelam dependências e riscos escondidos</li>
+        <li>Como estimar esforço em contexto real</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">💡</span>
+        <span>Assista junto ao Exemplo de Review para ver o ciclo completo de uma entrega ANBIMA.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'talk-review': {
+    title: 'Exemplo de Review · ANBIMA Data',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Gravação de uma Review real do time ANBIMA Data. Mostra como o time apresenta o que foi entregue, coleta feedback dos stakeholders e documenta decisões para o próximo ciclo.</p>
+      <h2 class="detail-section-title">O que você vai aprender</h2>
+      <ul class="checklist">
+        <li>Como estruturar a pauta de uma Review para gerar engajamento</li>
+        <li>Como demonstrar funcionalidades de forma que facilite feedback</li>
+        <li>Como conduzir a discussão com stakeholders sem perder o foco</li>
+        <li>Como documentar decisões e pendências ao final da sessão</li>
+        <li>O que fazer com o feedback recebido na Review</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">💡</span>
+        <span>Assista junto ao Exemplo de Refinamento para ver o ciclo completo de início a fim.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'talk-bastidores': {
+    title: 'ANBIMA · Bastidores de uma entrega',
+    badge: 'Talk',
+    category: 'Delivery',
+    color: '#059669',
+    bg: '#ECFDF5',
+    content: `
+      <p class="detail-intro">Um olhar nos bastidores de uma entrega real do time ANBIMA Data — as decisões, os impasses, os ajustes de rota e os aprendizados que raramente aparecem no slide de retrospectiva.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>O contexto do projeto e o que o time tentava resolver</li>
+        <li>Decisões críticas que moldaram o resultado final</li>
+        <li>O que deu errado e como o time respondeu</li>
+        <li>Como PM, PD e Engenharia colaboraram (ou não) ao longo do caminho</li>
+        <li>Aprendizados que o time levou para o próximo ciclo</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'teste-ab': {
+    title: 'Montar Teste A/B',
+    badge: 'Guia',
+    category: 'Métricas',
+    color: '#DC2626',
+    bg: '#FFF5F5',
+    content: `
+      <p class="detail-intro">Um teste A/B compara duas versões de uma experiência para determinar qual performa melhor segundo uma métrica definida. É o método mais rigoroso de validação de hipóteses comportamentais — e o mais mal usado.</p>
+      <h2 class="detail-section-title">Quando usar (e quando não usar)</h2>
+      <div class="comparison-row">
+        <div class="comparison-col">
+          <div class="comparison-col-label" style="color:#059669">✅ Use quando</div>
+          <ul class="checklist">
+            <li>Você tem volume de tráfego suficiente (mínimo ~1.000 conversões/semana)</li>
+            <li>A hipótese é específica e mensurável</li>
+            <li>A mudança afeta o comportamento do usuário de forma isolada</li>
+            <li>Você pode manter o teste rodando por pelo menos 2 semanas</li>
+          </ul>
+        </div>
+        <div class="comparison-col">
+          <div class="comparison-col-label" style="color:#DC2626">❌ Não use quando</div>
+          <ul class="checklist">
+            <li>O volume de tráfego é muito baixo — os resultados serão inconclusivos</li>
+            <li>A mudança é estrutural (design system completo, novo fluxo)</li>
+            <li>Você precisa de uma decisão imediata</li>
+            <li>O impacto é qualitativo, não comportamental</li>
+          </ul>
+        </div>
+      </div>
+      <h2 class="detail-section-title">Passo a passo</h2>
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-item-num" style="background:#DC2626">1</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Defina a hipótese</div>
+            <div class="step-item-desc">Formato: "Acreditamos que [mudança] vai aumentar [métrica] porque [razão]." Seja específico — "melhorar conversão" não é hipótese.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#DC2626">2</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Escolha a métrica primária e as métricas de guarda</div>
+            <div class="step-item-desc">Uma métrica principal que decide o vencedor. Métricas de guarda garantem que a variante não está ganhando num ponto e destruindo em outro.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#DC2626">3</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Calcule o tamanho de amostra necessário</div>
+            <div class="step-item-desc">Use uma calculadora de poder estatístico. Defina: efeito mínimo detectável (MDE), nível de confiança (95% padrão) e poder do teste (80%).</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#DC2626">4</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Configure controle e variante</div>
+            <div class="step-item-desc">Controle = versão atual. Variante = versão com a mudança. Divida o tráfego aleatoriamente (50/50 é o ideal se possível).</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#DC2626">5</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Rode por tempo suficiente</div>
+            <div class="step-item-desc">Nunca encerre o teste antes de atingir a amostra calculada. Peeking (olhar antes da hora e parar cedo) é o erro mais comum — infla falsos positivos.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-item-num" style="background:#DC2626">6</div>
+          <div class="step-item-content">
+            <div class="step-item-title">Analise e decida</div>
+            <div class="step-item-desc">Resultado estatisticamente significativo + efeito relevante = rollout. Inconclusivo = aprenda e reformule. Negativo = a hipótese estava errada — documente e siga.</div>
+          </div>
+        </div>
+      </div>
+      <div class="callout warning">
+        <span class="callout-icon">⚠️</span>
+        <span>Significância estatística não é suficiente. Um teste pode ser significativo e ter efeito tão pequeno que não vale a pena implementar. Sempre avalie o tamanho do efeito junto com o p-valor.</span>
+      </div>
+    `
+  },
+
+  'talk-design': {
+    title: 'Design Talk · Ferramentas de IA no Design',
+    badge: 'Talk',
+    category: 'Design',
+    color: '#0891B2',
+    bg: '#F0FDFF',
+    content: `
+      <p class="detail-intro">Uma conversa com Gaby Pantosi sobre como ferramentas de inteligência artificial estão mudando o fluxo de trabalho do designer — de geração de assets a prototipagem assistida e pesquisa acelerada.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>Panorama das ferramentas de IA mais relevantes para designers em 2024</li>
+        <li>Como usar IA para acelerar a geração de variações e ideação</li>
+        <li>IA na prototipagem: Figma AI, Framer, e outras ferramentas</li>
+        <li>Como integrar IA ao fluxo sem perder a curadoria e o julgamento de design</li>
+        <li>O que ainda é exclusivamente humano no design — e por quanto tempo</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">💡</span>
+        <span>Complementar ao Curso de IA para Produtividade na seção Operação.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'livro-human-eye': {
+    title: 'Web UI Design for the Human Eye',
+    badge: 'Livro EN',
+    category: 'Design',
+    color: '#0891B2',
+    bg: '#F0FDFF',
+    content: `
+      <p class="detail-intro">Um guia visual e prático sobre como o olho humano percebe interfaces. Foca em cor, espaço e contraste — os três pilares invisíveis que determinam se um UI parece profissional ou amador.</p>
+      <h2 class="detail-section-title">O que o livro cobre</h2>
+      <ul class="checklist">
+        <li><strong>Cor:</strong> como construir paletas que funcionam, teoria do contraste e acessibilidade</li>
+        <li><strong>Espaço:</strong> por que o espaço em branco não é "desperdício" — e como usá-lo intencionalmente</li>
+        <li><strong>Contraste:</strong> hierarquia visual através de contraste de peso, tamanho e cor</li>
+        <li>Como o olho varre a tela: padrões F e Z de leitura</li>
+        <li>Exemplos de antes e depois de interfaces reais melhoradas</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">📖</span>
+        <span>Indicado para PDs e qualquer pessoa que revisa ou aprova telas. Leitura rápida — muito visual, pouco texto.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">📁</span>
+        <span>PDF disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'livro-process': {
+    title: 'Web UI Design Process · The Visual Power of Mockups',
+    badge: 'Livro EN',
+    category: 'Design',
+    color: '#0891B2',
+    bg: '#F0FDFF',
+    content: `
+      <p class="detail-intro">Explora como o processo de criação de mockups — do wireframe ao high-fidelity — molda a qualidade final do produto. O livro defende que o mockup não é uma etapa de "embelezamento", mas o momento onde as decisões de produto se tornam concretas.</p>
+      <h2 class="detail-section-title">O que o livro cobre</h2>
+      <ul class="checklist">
+        <li>Por que mockups de alta fidelidade revelam problemas que wireframes escondem</li>
+        <li>O fluxo de trabalho do designer: do sketch ao protótipo testável</li>
+        <li>Como apresentar mockups para stakeholders e coletar feedback útil</li>
+        <li>A relação entre o processo de design e a velocidade de decisão do time</li>
+        <li>Ferramentas e técnicas para acelerar sem perder qualidade</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">📁</span>
+        <span>PDF disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'livro-trends': {
+    title: 'Web UI Trends · Dramatic Typography',
+    badge: 'Livro EN',
+    category: 'Design',
+    color: '#0891B2',
+    bg: '#F0FDFF',
+    content: `
+      <p class="detail-intro">Um olhar sobre tendências de UI com foco em tipografia dramática — como o uso expressivo de tipo se tornou uma das principais ferramentas de identidade visual em produtos digitais modernos.</p>
+      <h2 class="detail-section-title">O que o livro cobre</h2>
+      <ul class="checklist">
+        <li>A evolução da tipografia em UI: do texto funcional ao elemento visual</li>
+        <li>Tipografia como hierarquia: tamanho, peso e contraste a serviço da navegação</li>
+        <li>Como usar fontes expressivas sem sacrificar legibilidade</li>
+        <li>Exemplos de produtos que usam tipografia como diferencial de marca</li>
+        <li>Quando seguir tendências e quando priorizá-las menos</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">💡</span>
+        <span>Útil para PDs que querem ampliar o repertório visual e para PMs que querem entender por que algumas interfaces "sentem" mais premium que outras.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">📁</span>
+        <span>PDF disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'talk-team': {
+    title: 'Team Building',
+    badge: 'Talk',
+    category: 'Operação',
+    color: '#374151',
+    bg: '#F8F9FB',
+    content: `
+      <p class="detail-intro">Uma conversa sobre o que faz um time de produto funcionar de verdade — além das cerimônias e ferramentas. Explora dinâmicas de confiança, comunicação e colaboração que determinam se um grupo de pessoas vira um time de fato.</p>
+      <h2 class="detail-section-title">O que a talk cobre</h2>
+      <ul class="checklist">
+        <li>O que diferencia um grupo de um time — e por que isso importa</li>
+        <li>Confiança psicológica: como criar espaço para risco e erro</li>
+        <li>Dinâmicas práticas para aproximar times distribuídos ou novos</li>
+        <li>Como identificar e destravar conflitos de comunicação</li>
+        <li>O papel do PM e do PD na construção de cultura de time</li>
+      </ul>
+      <div class="callout info">
+        <span class="callout-icon">🎬</span>
+        <span>Vídeo disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'curso-ia': {
+    title: 'IA para Produtividade · Construindo seu primeiro Agente de IA',
+    badge: 'Curso',
+    category: 'Operação',
+    color: '#374151',
+    bg: '#F8F9FB',
+    content: `
+      <p class="detail-intro">Curso prático sobre como usar inteligência artificial para ampliar a produtividade no dia a dia de produto — de automações simples até a construção de um agente de IA personalizado para tarefas recorrentes.</p>
+      <h2 class="detail-section-title">O que o curso cobre</h2>
+      <ul class="checklist">
+        <li>Como estruturar prompts para obter resultados consistentes e reutilizáveis</li>
+        <li>Ferramentas de IA para pesquisa, síntese e geração de conteúdo</li>
+        <li>O que é um agente de IA e como ele difere de um chatbot</li>
+        <li>Passo a passo para construir seu primeiro agente com ferramentas no-code</li>
+        <li>Casos de uso reais: resumir entrevistas, gerar documentação, automatizar relatórios</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">💡</span>
+        <span>Complementar ao Design Talk sobre Ferramentas de IA, que aborda o uso específico para designers.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">📁</span>
+        <span>Material disponível localmente via OneDrive do time.</span>
+      </div>
+    `
+  },
+
+  'curso-storytelling': {
+    title: 'Storytelling para Negócios · Raphael Farinazzo',
+    badge: 'Curso',
+    category: 'Stakeholders',
+    color: '#92400E',
+    bg: '#FEFCE8',
+    content: `
+      <p class="detail-intro">Curso com Raphael Farinazzo sobre como construir narrativas que convencem, engajam e movem stakeholders a tomar decisões. Essencial para PMs e PDs que precisam apresentar estratégia, resultados ou propostas.</p>
+      <h2 class="detail-section-title">O que o curso cobre</h2>
+      <ul class="checklist">
+        <li>Por que storytelling não é "contar histórias bonitas" — é estrutura e intenção</li>
+        <li>Os frameworks clássicos (Pirâmide de Minto, jornada do herói) adaptados para produto</li>
+        <li>Como estruturar uma apresentação para stakeholders céticos</li>
+        <li>Dados + narrativa: como fazer números contarem uma história</li>
+        <li>Exercícios práticos para desenvolver sua voz e estilo de comunicação</li>
+      </ul>
+      <div class="callout tip">
+        <span class="callout-icon">💡</span>
+        <span>Útil em conjunto com o guia de North Star — comunicar uma estrela-guia para stakeholders exige exatamente as habilidades de storytelling abordadas aqui.</span>
+      </div>
+      <div class="callout info">
+        <span class="callout-icon">📁</span>
+        <span>Material disponível localmente via OneDrive do time.</span>
       </div>
     `
   }
